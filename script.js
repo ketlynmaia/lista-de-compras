@@ -3,7 +3,7 @@ const newIten = document.getElementById("newIten");
 const addButton = document.getElementById("add");
 const lista = document.getElementById("lista");
 const alertBox = document.querySelector(".alert");
-let items = [];
+let items = ["Pão de forma", "Bolacha", "Café preto", "Suco de laranja" ];
 
 //aqui eu criei um event que com um click, o botão volta
 backButton.addEventListener("click", function () {

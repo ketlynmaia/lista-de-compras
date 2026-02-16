@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quicklist</title>
+</head>
+
+<body>
+  <div class="title">
+    <img src="./assets/logo.png" alt="Logo da Quicklist">
+    <h1>quicklist</h1>
+
+  </div>
+
+  <div class="page-top">
+    <button id="back" onclick="history.back()"> Voltar </button>
+    <span class="week-shop">
+      Compras da semana
+    </span>
+  </div>
+
+  <div class="add-itens">
+    <input type="text" name="newIten" id="newIten" placeholder="Adicione um novo item">
+    <label for="newIten"></label>
+
+    <button id="add">Adicionar item</button>
+  </div>
+
+  <ul id="lista">
+
+    <li class="list">
+      <div class="check-item">
+        <input type="checkbox" id="pao-de-forma" name="iten" value="pao-de-forma">
+        <label for="pao-de-forma">Pão de Forma</label>
+      </div>
+
+      <div class="icon-delete">
+        <i class="hgi hgi-stroke hgi-delete-02"></i>
+      </div>
+    </li>
+
+
+    <li class="list">
+      <div class="check-item">
+        <input type="checkbox" id="cafe-preto" name="iten" value="cafe-preto">
+        <label for="cafe-preto">Café preto</label>
+      </div>
+
+      <div class="icon-delete">
+        <i class="hgi hgi-stroke hgi-delete-02"></i>
+      </div>
+    </li>
+
+
+    <li class="list">
+      <div class="check-item">
+        <input type="checkbox" id="suco-de-laranja" name="iten" value="suco-de-laranja">
+        <label for="suco-de-laranja">Suco de laranja</label>
+      </div>
+
+      <div class="icon-delete">
+        <i class="hgi hgi-stroke hgi-delete-02"></i>
+      </div>
+    </li>
+
+
+    <li class="list">
+      <div class="check-item">
+        <input type="checkbox" id="bolacha" name="iten" value="bolacha">
+        <label for="bolacha">Bolacha</label>
+      </div>
+
+      <div class="icon-delete">
+        <i class="hgi hgi-stroke hgi-delete-02"></i>
+      </div>
+    </li>
+
+  </ul>
+
+  <div class="alert">
+    <div class="alert-content">
+      <i class="hgi hgi-stroke hgi-alert-circle"></i>
+      <span>O intem foi removido da lista</span>
+    </div>
+
+    <div class="alert-action">
+      <i class="hgi hgi-stroke hgi-cancel-01"></i>
+    </div>
+  </div>
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
